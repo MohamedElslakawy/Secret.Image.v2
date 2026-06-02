@@ -1,0 +1,4 @@
+# The name of used libraries in the project.
+customtkinter
+tkinter
+Pillow
